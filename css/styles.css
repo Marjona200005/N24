@@ -30,30 +30,87 @@ img{
     padding-right: 20px;
 }
 .site-header {
+
 }
 .site-header-top {
+    background-color: #F6F6F6;
+    padding-top: 30px;
+    padding-bottom: 30px;
 }
 .site-header-top-container {
-}
-.container {
+    display: flex;
+    align-items: center;
 }
 .logo {
+    display: flex;
+    background-color: #fff;
+    padding: 8px 6px;
+    margin-right: 35px;
+    border-radius: 7px;
+}
+.logo:hover{
+    opacity: 0.8;
+}
+.logo:active{
+    opacity: 0.6;
 }
 .logo-img {
 }
 .currency-rates {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin-left: 30%;
+    list-style: none;
 }
-.currency-rates-item {
+
+.currency-rates-item:not(:last-child) {
+    margin-right: 25px;
 }
 .currency-rates-type {
+    color: #2959ce;
 }
 .currency-rates-value {
 }
 .lang-toggle {
+    display: flex;
+    padding: 5px;
+    border-radius: 39px;
+    background-color: #dce6ff;
+    margin-right: 25px;
 }
 .lang-toggle-link {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+    border-radius: 50%;
+    line-height: 30px;
+    text-align: center;
+    text-decoration: none;
+    color:#a6a6a6;
 }
 .lang-toggle-link-active {
+    background-color: #fff;
+    color: #000;
 }
-.button-primary {
+.button{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    padding: 13px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    line-height: normal;
+}
+.button-primary{
+    background-color: #7296ec;
+    color: #fff;
+}
+.button-primary:hover{
+    opacity: 0.8;
+}
+.button-primary:active{
+    opacity: 0.6;
 }
