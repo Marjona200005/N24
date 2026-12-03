@@ -12,7 +12,7 @@ body{
     padding: 0;
     margin: 0;
     font-size: 16px;
-    line-height: 22;
+    line-height: 2.2;
     font-family: "Rubik","Arial",san-serif;
     background-color: #fff;
     color: #4A4B4C;
@@ -28,4 +28,32 @@ img{
     margin-right: auto;
     padding-left: 20px;
     padding-right: 20px;
+}
+.site-header {
+}
+.site-header-top {
+}
+.site-header-top-container {
+}
+.container {
+}
+.logo {
+}
+.logo-img {
+}
+.currency-rates {
+}
+.currency-rates-item {
+}
+.currency-rates-type {
+}
+.currency-rates-value {
+}
+.lang-toggle {
+}
+.lang-toggle-link {
+}
+.lang-toggle-link-active {
+}
+.button-primary {
 }
