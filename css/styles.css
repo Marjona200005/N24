@@ -33,9 +33,6 @@ img{
     outline: 2px dashed #7296ec;
     outline-offset: 3px;
 }
-.site-header {
-
-}
 .site-header-top {
     background-color: #F6F6F6;
     padding-top: 30px;
@@ -44,12 +41,12 @@ img{
 .site-header-top-container {
     display: flex;
     align-items: center;
+    justify-content:space-evenly;
 }
 .logo {
     display: flex;
     background-color: #fff;
     padding: 8px 6px;
-    margin-right: 35px;
     border-radius: 7px;
 }
 .logo:hover{
@@ -64,7 +61,6 @@ img{
     display: flex;
     align-items: center;
     padding: 0;
-    margin-left: 30%;
     list-style: none;
 }
 
@@ -81,7 +77,7 @@ img{
     padding: 5px;
     border-radius: 39px;
     background-color: #dce6ff;
-    margin-right: 25px;
+    margin-right: 10px;
 }
 .lang-toggle-link {
     width: 30px;
