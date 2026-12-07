@@ -142,7 +142,8 @@ img{
     margin: 0;
     list-style: none;
 }
-.site-nav-item {
+.site-nav-item:not(:last-child) {
+    margin-right: 30px;
 }
 .site-nav-link {
 }
