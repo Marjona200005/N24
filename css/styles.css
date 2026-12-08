@@ -132,7 +132,12 @@ img{
 }
 .site-nav {
     border: 1px solid #E5E5E5;
-    padding-bottom: 20px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: normal;
+    margin-bottom: 40px;
 }
 .site-nav-list {
     display: flex;
@@ -142,8 +147,27 @@ img{
     margin: 0;
     list-style: none;
 }
+
+.site-nav-item{
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
 .site-nav-item:not(:last-child) {
     margin-right: 30px;
 }
 .site-nav-link {
+    display:block;
+    color: #7f7f7f;
+    text-decoration: none;
 }
+
+.site-nav-link:hover{
+    color: #7296ec;
+}
+.site-nav-link:active{
+    opacity: 0.6;
+}
+.site-header-banner-link{
+    display: flex;
+}
+
