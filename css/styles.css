@@ -104,6 +104,7 @@ img{
     border-radius: 10px;
     cursor: pointer;
     line-height: normal;
+    border: 0;
 }
 .button-primary{
     background-color: #7296ec;
@@ -179,7 +180,8 @@ img{
 .news-grid {
     width: 393px;
     margin-left: 10px;
-    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-bottom: -10px;
 }
 .article-card {
     padding: 20px 27px 25px;
@@ -213,6 +215,7 @@ img{
     margin-bottom: 16px;
     object-fit: cover;
     border-radius: 10px;
+    margin-top: auto;
 }
 .article-card-footer {
     display: flex;
@@ -230,7 +233,17 @@ img{
     color: #5e5f61;
 
 }
-.article-card-source {
+.notification-ota {
+    margin: 60px 75px;
+    background-color: #ffd7ba;
+    padding: 25px 70px 25px 25px;
+    border-radius:10px ;
+    display: flex;
+    align-items: center;
 }
-.article-card-time {
+.notification-cta-text {
+}
+.button {
+}
+.button-orange {
 }
