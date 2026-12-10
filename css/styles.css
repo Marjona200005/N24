@@ -172,66 +172,90 @@ img{
     display: flex;
 }
 
-.main-content{
+.main-content {
     padding-top: 50px;
+}
+
+/* Barcha kartochkalarni o'rab turuvchi ota-ona konteyner */
+.news-grid {
+    display: flex;
     flex-wrap: wrap;
     margin-left: -10px;
-}
-.news-grid {
-    width: 393px;
-    margin-left: 10px;
-    margin-left: 10px;
     margin-bottom: -10px;
 }
+
+/* Har bir kartochkaning o'lchami va tashqi masofasi */
+.new-grid {
+    width: 393px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+/* Kartochkaning ichki ko'rinishi */
 .article-card {
-    padding: 20px 27px 25px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 17px 15px;
     border-radius: 15px;
     background-color: #f6f6f6;
+    box-sizing: border-box;
 }
+
 .article-card-title {
     margin-top: 0;
+    margin-bottom: 10px;
     font-size: 20px;
     line-height: 26px;
     font-weight: 500;
 }
+
 .article-card-link {
     display: inline-block;
     color: #000;
     text-decoration: none;
 }
-.article-card-link:hover{
+
+.article-card-link:hover {
     color: #7296ec;
 }
-.article-card-link:active{
+
+.article-card-link:active {
     opacity: 0.6;
 }
+
 .article-card-text {
     margin-top: 0;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 22px;
+    color: #4a4b4c;
 }
+
 .article-card-img {
-    width: 360px;
+    width: 100%;
     height: 165px;
-    margin-bottom: 16px;
+    margin-top: auto;
+    margin-bottom: 15px;
     object-fit: cover;
     border-radius: 10px;
-    margin-top: auto;
 }
+
 .article-card-footer {
     display: flex;
     align-items: center;
 }
+
 .article-card-source-icon {
     width: 20px;
     height: 20px;
     margin-right: 10px;
     border-radius: 5px;
 }
+
 .article-card-sourse-time {
     font-size: 12px;
     line-height: normal;
     color: #5e5f61;
-
 }
 .notification-ota {
     margin: 60px 75px;
@@ -250,6 +274,4 @@ img{
 .button-orange {
     background-color: #f78b3b;
     color: #fff;
-}
-.button-orange {
 }
