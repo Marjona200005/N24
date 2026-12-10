@@ -110,10 +110,10 @@ img{
     background-color: #7296ec;
     color: #fff;
 }
-.button-primary:hover{
+.button:hover{
     opacity: 0.8;
 }
-.button-primary:active{
+.button:active{
     opacity: 0.6;
 }
 .global-search-form{
@@ -240,10 +240,16 @@ img{
     border-radius:10px ;
     display: flex;
     align-items: center;
+    justify-content: space-between;
 }
 .notification-cta-text {
+    font-style: 20px;
+    line-height: 26px;
+    font-weight: 500;
 }
-.button {
+.button-orange {
+    background-color: #f78b3b;
+    color: #fff;
 }
 .button-orange {
 }
