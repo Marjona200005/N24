@@ -56,8 +56,7 @@ img{
 .logo:active{
     opacity: 0.6;
 }
-.logo-img {
-}
+
 .currency-rates {
     display: flex;
     align-items: center;
@@ -71,8 +70,7 @@ img{
 .currency-rates-type {
     color: #2959ce;
 }
-.currency-rates-value {
-}
+
 .lang-toggle {
     display: flex;
     padding: 5px;
