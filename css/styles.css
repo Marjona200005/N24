@@ -277,9 +277,7 @@ img{
     background-color: #f78b3b;
     color: #fff;
 }
-.global-news{
-    width: 797px;
-}
+
 .global-news-heading {
     font-size: 24px;
     line-height: normal;
@@ -356,8 +354,17 @@ img{
     padding: 17px;
 }
 /* LAYOUT */
-.layout-sidebar{
+.layout-2-1{
+    display: flex;
+    align-items: flex-start;
+}
+.layout-2-1-main{
+    width: 797px;
+    margin-right: 10px;
+}
+.layout-2-1-sidebar{
     width: 393px;
+    margin-top: 49px;
 }
 /* SITEBAR */
 .sidebar{
