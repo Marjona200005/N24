@@ -176,6 +176,8 @@ img{
 
 .main-content {
     padding-top: 50px;
+    flex-grow: 1;
+    padding-bottom: 100px;
 }
 
 /* Barcha kartochkalarni o'rab turuvchi ota-ona konteyner */
@@ -370,6 +372,17 @@ img{
 .sidebar{
     width: 393px;
 }
+/* SITEBAR-AD */
+.sidebar-ad-link{
+    display: flex;
+}
+.sidebar-ad-img{
+    width: 393px;
+    border-radius: 15px;
+    height: 338px;
+    object-fit: cover;
+}
+
 /* SIDEBAR-NEWS-CARD */
 
 .sidebar-news-card {
